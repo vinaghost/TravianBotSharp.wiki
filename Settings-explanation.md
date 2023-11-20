@@ -10,7 +10,7 @@
 
 The selected tribe will apply to **new** villages in the future. 
 
-_This setting won't affect old villages_
+_This setting won't affect old villages (villages TBS found before)_
 
 ## Activity settings
 
