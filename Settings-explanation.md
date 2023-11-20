@@ -47,3 +47,68 @@ If enabled, when new villages are founds, TBS will navigate to the field & build
 | ![image](https://github.com/vinaghost/TravianBotSharp/assets/29301246/e49b050c-e237-4f45-b3fb-e98610c9980c) | 
 |:--:| 
 | *Village settings UI* |
+
+## Upgrade settings
+
+### Use hero resources
+When upgrading, if lack of resources, TBS will go into hero's inventory to take resources.
+
+### Use Roman queue logic
+Normally TBS will build with 1 building or 2 buildings (if has plus)
+
+When this option is enabled, it will be assumed to build like the Roman tribe, maximum 2 buildings or 3 buildings (if has plus)
+
+### Use Watch ads upgrade method 
+TBS will use the right Upgrade button to upgrade buildings
+
+## Auto refresh
+
+### Enable auto refresh
+If enabled, TBS will update resource field page to get info about storage
+
+### Refresh every
+
+These settings allow you to config how long TBS should update this village
+
+## NPC Crop exchange settings
+### Enable NPC Crop exchange
+
+If enabled, TBS will auto NPC crop into other resources
+
+### Granary
+
+How full is the granary to trigger auto NPC 
+
+### Ratio
+
+How TBS divides resources
+
+Formula is sum_all_resource * ( ratio res / sum ratio res) = resource each res
+
+## Village information
+
+### Tribe
+This setting is for troop training below, choose the correct tribe for the village to get training troop works
+
+## Troop training settings
+
+### Enable train troop
+
+If enabled, TBS will auto train troop
+
+### Next train troop
+
+Train troop will loop through all buildings its need (barrack, stable, and workshop) 
+
+After trained troop, TBS will wait until next train troop and start again
+
+### Train maximum number if low on resource
+
+You set troop should train 10 units but resource only allow 9 units.
+
+If enabled, TBS will train 9 units otherwise it won't train.
+
+### Train in barrack/stable/workshop
+
+None means disable
+Min = 1 & Max = 10 means random between 1 < x < 10
