@@ -1,4 +1,5 @@
 # Account settings
+
 | ![image](https://github.com/vinaghost/TravianBotSharp/assets/29301246/17fc3c9d-eaa0-4f02-9e2b-243f563a5c5e) | 
 |:--:| 
 | *Account settings UI* |
@@ -40,6 +41,9 @@ Delay between tasks, this is the time delay after each task shown in debug tab
 
 If enabled, when new villages are founds, TBS will navigate to the field & building page to update.
 
-# Farm settings
 
 # Village settings
+
+| ![image](https://github.com/vinaghost/TravianBotSharp/assets/29301246/e49b050c-e237-4f45-b3fb-e98610c9980c) | 
+|:--:| 
+| *Village settings UI* |
