@@ -1,6 +1,6 @@
 # Account settings
 
-| ![image](https://github.com/vinaghost/TravianBotSharp/assets/29301246/17fc3c9d-eaa0-4f02-9e2b-243f563a5c5e) | 
+| ![image](https://github.com/vinaghost/TravianBotSharp/assets/29301246/f0fd8f25-c848-4da0-bf42-ee94dde9a6b3)| 
 |:--:| 
 | *Account settings UI* |
 
@@ -39,12 +39,12 @@ Delay between tasks, this is the time delay after each task shown in debug tab
 
 ### Auto load village
 
-If enabled, when new villages are founds, TBS will navigate to the field & building page to update.
+If enabled, when new villages are found, TBS will navigate to the field & building page to update.
 
 
 # Village settings
 
-| ![image](https://github.com/vinaghost/TravianBotSharp/assets/29301246/e49b050c-e237-4f45-b3fb-e98610c9980c) | 
+| ![image](https://github.com/vinaghost/TravianBotSharp/assets/29301246/233130cc-a82d-4c17-8a15-c07e38a73ace) | 
 |:--:| 
 | *Village settings UI* |
 
