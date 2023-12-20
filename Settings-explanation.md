@@ -98,7 +98,15 @@ Formula is sum_all_resource * ( ratio res / sum ratio res) = resource each res
 ## Village information
 
 ### Tribe
-This setting is for troop training below, choose the correct tribe for the village to get training troop works
+Choose tribe for village
+
+_If you play on NYS server, you can change tribe village here_
+
+## Feature settings
+
+### Auto claim village's quest
+
+Auto claim side quest (not daily)
 
 ## Troop training settings
 
