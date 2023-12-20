@@ -9,9 +9,9 @@
 
 ### Tribe
 
-The selected tribe will apply to **new** villages in the future. 
+This will apply to all village Bot found.
 
-_This setting won't affect old villages (villages TBS found before)_
+_If you play on NYS server, you should change in village setting._
 
 ## Activity settings
 
@@ -21,7 +21,7 @@ Time per access can be online, if you use multiple access TBS will rotate for yo
 
 ### Sleep time
 
-The time account is offline and the browser will be shut down, no activity at this time.
+The time account is offline (not TBS) and the browser will be shut down, there is no activity at this time.
 
 _If you have multiple access, consider using short sleep time to simulate break time between duals_
 
@@ -29,18 +29,28 @@ _If you have multiple access, consider using short sleep time to simulate break 
 
 ### Click delay
 
-Delay between clicks prevents inhuman reaction 
+The delay between clicks prevents inhuman behaviors
 
 ### Task delay
 
-Delay between tasks, this is the time delay after each task shown in debug tab
+Delay between tasks, this is the time delay after each task shown in the debug tab
 
-## Update settings
+## Feature settings
 
-### Auto load village
+### Auto load village's buildings
 
 If enabled, when new villages are found, TBS will navigate to the field & building page to update.
 
+### Auto start adventure
+
+If enabled, when Hero is home and there is an adventure, TBS will start the first adventure
+
+## Chrome settings
+
+### Headless chrome
+If enabled, TBS will use headless mode instead of normal browser.
+
+More info here [https://developer.chrome.com/docs/chromium/new-headless](https://developer.chrome.com/docs/chromium/new-headless)
 
 # Village settings
 
