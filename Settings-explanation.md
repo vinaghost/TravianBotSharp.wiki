@@ -68,8 +68,11 @@ Normally TBS will build with 1 building or 2 buildings (if has plus)
 
 When this option is enabled, it will be assumed to build like the Roman tribe, maximum 2 buildings or 3 buildings (if has plus)
 
-### Use Watch ads upgrade method 
+### Use special upgrade method 
 TBS will use the right Upgrade button to upgrade buildings
+
+- watch ads button ( travian official)
+- upgrade to max level button  (ttwars)
 
 ## Auto refresh
 
